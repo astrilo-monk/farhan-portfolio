@@ -80,7 +80,7 @@ export const projects = [
     color: "magenta"
   },
 
-  // ----- Completed, newest first -----
+  // ----- Completed with live link, newest first -----
   {
     title: "hospms-swe-lab",
     year: "2026",
@@ -111,26 +111,7 @@ export const projects = [
     tags: ["Next.js", "Tailwind", "Zustand"],
     icon: ListChecks,
     repo: gh("dsaflo"),
-    color: "yellow"
-  },
-  {
-    title: "linkedin-larper",
-    year: "2026",
-    description:
-      "Scores LinkedIn profile text from 0 to 100 for buzzwords, title inflation and thought-leader signaling.",
-    tags: ["Next.js", "Text Analysis"],
-    icon: Linkedin,
-    repo: gh("linkedin-larper"),
-    color: "cyan"
-  },
-  {
-    title: "time-complexity",
-    year: "2026",
-    description:
-      "Independent time and space complexity analyzer built to power Code Tracer.",
-    tags: ["JavaScript", "Static Analysis"],
-    icon: Gauge,
-    repo: gh("time-complexity"),
+    live: "https://dsaflo.vercel.app/",
     color: "yellow"
   },
   {
@@ -156,16 +137,6 @@ export const projects = [
     color: "magenta"
   },
   {
-    title: "ascii-art",
-    year: "2026",
-    description:
-      "Java version of the ASCII camera, using OpenCV for webcam capture and JavaFX for rendering.",
-    tags: ["Java", "OpenCV", "JavaFX"],
-    icon: Terminal,
-    repo: gh("ascii-art"),
-    color: "yellow"
-  },
-  {
     title: "saarthi",
     year: "2025",
     description:
@@ -175,6 +146,38 @@ export const projects = [
     repo: gh("saarthi"),
     live: "https://saarthi-astrilo-monk.vercel.app/",
     color: "magenta"
+  },
+
+  // ----- Completed without live link, newest first -----
+  {
+    title: "linkedin-larper",
+    year: "2026",
+    description:
+      "Scores LinkedIn profile text from 0 to 100 for buzzwords, title inflation and thought-leader signaling.",
+    tags: ["Next.js", "Text Analysis"],
+    icon: Linkedin,
+    repo: gh("linkedin-larper"),
+    color: "cyan"
+  },
+  {
+    title: "time-complexity",
+    year: "2026",
+    description:
+      "Independent time and space complexity analyzer built to power Code Tracer.",
+    tags: ["JavaScript", "Static Analysis"],
+    icon: Gauge,
+    repo: gh("time-complexity"),
+    color: "yellow"
+  },
+  {
+    title: "ascii-art",
+    year: "2026",
+    description:
+      "Java version of the ASCII camera, using OpenCV for webcam capture and JavaFX for rendering.",
+    tags: ["Java", "OpenCV", "JavaFX"],
+    icon: Terminal,
+    repo: gh("ascii-art"),
+    color: "yellow"
   },
   {
     title: "country-weather-explorer",
