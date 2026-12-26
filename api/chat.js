@@ -98,6 +98,11 @@ export default async function handler(req, res) {
     return res.status(503).json({ error: "Chat is unavailable right now." });
   }
 
+  const apiKey = process.env.LLM_API_KEY;
+  if (!apiKey) {
+    return res.status(503).json({ error: "Chat is not set up yet." });
+  }
+
   const ip = clientIp(req);
   try {
     const limit = await checkRateLimit(ip);
@@ -107,11 +112,6 @@ export default async function handler(req, res) {
   } catch (error) {
     console.error("Chat rate limit error:", error instanceof Error ? error.message : "unknown");
     return res.status(503).json({ error: "Chat is unavailable right now." });
-  }
-
-  const apiKey = process.env.LLM_API_KEY;
-  if (!apiKey) {
-    return res.status(503).json({ error: "Chat is not set up yet." });
   }
 
   const model = (process.env.LLM_MODEL || DEFAULT_MODEL).trim() || DEFAULT_MODEL;
