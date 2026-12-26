@@ -1,5 +1,5 @@
-import { journey, profile, skillGroups } from "../profile";
-import { getProject, projects } from "../projectsData";
+import { journey, profile, skillGroups } from "../profile.js";
+import { getProject, projects } from "../projectsData.js";
 
 export const COMMAND_NAMES = [
   "help",
@@ -45,7 +45,7 @@ const NON_TYPO_WORDS = new Set([
   "list"
 ]);
 
-function levenshtein(a, b) {
+function editDistance(a, b) {
   const m = a.length;
   const n = b.length;
   const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
@@ -55,6 +55,9 @@ function levenshtein(a, b) {
     for (let j = 1; j <= n; j += 1) {
       const cost = a[i - 1] === b[j - 1] ? 0 : 1;
       dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        dp[i][j] = Math.min(dp[i][j], dp[i - 2][j - 2] + 1);
+      }
     }
   }
   return dp[m][n];
@@ -79,7 +82,7 @@ export function suggestCommand(input) {
   let best = null;
   let bestDist = Infinity;
   for (const cmd of candidates) {
-    const dist = levenshtein(first, cmd);
+    const dist = editDistance(first, cmd);
     if (dist > 0 && dist <= maxDist && dist < bestDist) {
       best = cmd;
       bestDist = dist;
