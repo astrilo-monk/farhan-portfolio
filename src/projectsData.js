@@ -77,6 +77,7 @@ export const projects = [
     tags: ["Rust", "Desktop", "SQLite"],
     icon: Clock,
     repo: gh("tempo"),
+    live: "https://github.com/astrilo-monk/tempo/releases",
     color: "magenta"
   },
 
@@ -113,6 +114,17 @@ export const projects = [
   },
 
   // ----- Everything else, newest first -----
+  {
+    title: "hospms-swe-lab",
+    year: "2026",
+    description:
+      "Hospital Management Information System (HMIS) web app with role-based doctor, pharmacy, admin and patient consoles for prescriptions, billing, inventory, appointments and staff management.",
+    tags: ["JavaScript", "HTML/CSS", "SWE Lab"],
+    icon: Building2,
+    repo: gh("hospms-swe-lab"),
+    live: "https://hospms-swe-lab.vercel.app",
+    color: "cyan"
+  },
   {
     title: "dsaflo",
     year: "2026",
