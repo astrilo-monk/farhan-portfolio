@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Router, usePath } from "./router";
 import AmbientBackground from "./components/AmbientBackground";
 import { BlogAuthProvider } from "./components/BlogAuth";
+import ChatTerminal from "./components/ChatTerminal";
 import BlogPage from "./pages/BlogPage";
 import BlogPostPage from "./pages/BlogPostPage";
 import ContactPage from "./pages/ContactPage";
@@ -140,6 +141,7 @@ function Shell() {
         {postMatch ? <BlogPostPage id={postMatch[1]} /> : route ? <route.Page /> : <NotFoundPage />}
       </main>
       <Footer />
+      <ChatTerminal />
     </div>
   );
 }
