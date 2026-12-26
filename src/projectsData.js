@@ -43,8 +43,7 @@ export const projects = [
       "Step-by-step code execution visualizer with memory and pointer views, plain-English explanations and a beginner mode.",
     tags: ["Developer Tools", "Visualization", "AI"],
     icon: Monitor,
-    repo: gh("code-tracer-guide"),
-    repoLabel: "OPEN GUIDE",
+    repo: gh("code-tracer"),
     live: "https://code-tracer-liart.vercel.app/",
     color: "magenta"
   },
@@ -81,39 +80,7 @@ export const projects = [
     color: "magenta"
   },
 
-  // ----- In progress -----
-  {
-    title: "hms-oops-proj",
-    status: "IN PROGRESS",
-    description:
-      "Hotel management system in core Java built on OOP fundamentals: room types, guests, bookings, invoices and payments, with a terminal UI and in-memory storage.",
-    tags: ["Java", "OOP", "CLI"],
-    icon: Building2,
-    repo: gh("hms-oops-proj"),
-    color: "yellow"
-  },
-  {
-    title: "encryption-chat",
-    status: "IN PROGRESS",
-    description:
-      "Secure chat app with a FastAPI backend that stores only ciphertext and public keys, plus TOTP multi-factor auth, replay protection and rate limiting.",
-    tags: ["FastAPI", "MongoDB", "Security"],
-    icon: Lock,
-    repo: gh("encryption-chat"),
-    color: "cyan"
-  },
-  {
-    title: "cron-job",
-    status: "IN PROGRESS",
-    description:
-      "Keep-alive service that calls a backend every 10 minutes so free-tier servers don't go to sleep.",
-    tags: ["Automation", "Backend"],
-    icon: Timer,
-    repo: gh("cron-job"),
-    color: "magenta"
-  },
-
-  // ----- Everything else, newest first -----
+  // ----- Completed, newest first -----
   {
     title: "hospms-swe-lab",
     year: "2026",
@@ -124,6 +91,17 @@ export const projects = [
     repo: gh("hospms-swe-lab"),
     live: "https://hospms-swe-lab.vercel.app",
     color: "cyan"
+  },
+  {
+    title: "hms-oops-proj",
+    year: "2026",
+    description:
+      "Hotel management system in core Java built on OOP fundamentals: room types, guests, bookings, invoices and payments, with a terminal UI and in-memory storage.",
+    tags: ["Java", "OOP", "CLI"],
+    icon: Building2,
+    repo: gh("hms-oops-proj"),
+    live: "https://hms-oops-proj.vercel.app",
+    color: "yellow"
   },
   {
     title: "dsaflo",
@@ -144,16 +122,6 @@ export const projects = [
     icon: Linkedin,
     repo: gh("linkedin-larper"),
     color: "cyan"
-  },
-  {
-    title: "compiler",
-    year: "2026",
-    description:
-      "Toy language (Lox) implementation in Java, following Crafting Interpreters for the semester 5 compiler syllabus.",
-    tags: ["Java", "Compilers"],
-    icon: Cpu,
-    repo: gh("compiler"),
-    color: "magenta"
   },
   {
     title: "time-complexity",
@@ -198,16 +166,6 @@ export const projects = [
     color: "yellow"
   },
   {
-    title: "http-server-java",
-    year: "2026",
-    description:
-      "HTTP server built from scratch in Java to learn request handling and backend fundamentals.",
-    tags: ["Java", "HTTP", "Backend"],
-    icon: Server,
-    repo: gh("http-server-java"),
-    color: "cyan"
-  },
-  {
     title: "saarthi",
     year: "2025",
     description:
@@ -245,7 +203,49 @@ export const projects = [
       "My LeetCode solutions in Java, organized by topic and difficulty.",
     tags: ["Java", "DSA"],
     icon: Code2,
-    repo: gh("leetcode"),
+    repo: gh("leetcode-questions"),
+    color: "cyan"
+  },
+
+  // ----- In progress -----
+  {
+    title: "encryption-chat",
+    status: "IN PROGRESS",
+    description:
+      "Secure chat app with a FastAPI backend that stores only ciphertext and public keys, plus TOTP multi-factor auth, replay protection and rate limiting.",
+    tags: ["FastAPI", "MongoDB", "Security"],
+    icon: Lock,
+    repo: gh("encryption-chat"),
+    color: "cyan"
+  },
+  {
+    title: "cron-job",
+    status: "IN PROGRESS",
+    description:
+      "Keep-alive service that calls a backend every 10 minutes so free-tier servers don't go to sleep.",
+    tags: ["Automation", "Backend"],
+    icon: Timer,
+    repo: gh("cron-job"),
+    color: "magenta"
+  },
+  {
+    title: "compiler",
+    status: "IN PROGRESS",
+    description:
+      "Toy language (Lox) implementation in Java, following Crafting Interpreters for the semester 5 compiler syllabus.",
+    tags: ["Java", "Compilers"],
+    icon: Cpu,
+    repo: gh("compiler"),
+    color: "magenta"
+  },
+  {
+    title: "http-server-java",
+    status: "IN PROGRESS",
+    description:
+      "HTTP server built from scratch in Java to learn request handling and backend fundamentals.",
+    tags: ["Java", "HTTP", "Backend"],
+    icon: Server,
+    repo: gh("http-server-java"),
     color: "cyan"
   }
 ];
