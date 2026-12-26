@@ -64,8 +64,11 @@ export function buildVoiceSection({ includeSamples = true } = {}) {
 
 export function buildSystemPrompt() {
   const profileLines = [
-    `${profile.name} (${profile.alias}) | ${profile.role} | ${profile.experience}`,
-    `Location: ${profile.location} | Status: ${profile.status} | Stack: ${profile.stack.join(",")}`,
+    `${profile.name} (Farhan / ${profile.alias}) | ${profile.role} | ${profile.experience}`,
+    `MAKAUT, 3rd year (5th sem 2026-27) | Location: ${profile.location} | Status: ${profile.status}`,
+    `Career focus: backend, SDE, systems, infrastructure, developer tools (not frontend-only/MERN).`,
+    `Languages: Java (~1 yr, DSA/backend), Rust (developing), C (low-level learning, kilo text-editor), Python (FastAPI/CV/tracing). Stack: ${profile.stack.join(",")}`,
+    `Planned (not built yet): MiniDB (small DB engine), tempo-server (Java 21/Spring Boot 3 backend for Tempo).`,
     `Email: ${profile.email} | GitHub: ${profile.github} | LinkedIn: ${profile.linkedin} | LeetCode: ${profile.leetcode} | Resume: ${profile.resume}`
   ];
 

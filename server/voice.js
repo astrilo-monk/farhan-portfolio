@@ -19,11 +19,18 @@ export const voice = {
     "Never invent opinions, experiences, reasons, or challenges."
   ],
 
-  // Only add interests that are genuinely true.
-  // These are NOT skills or experience. Leave empty until you fill them in.
-  interests: [],
+  // True engineering interests (NOT skills or experience).
+  interests: [
+    "Backend engineering",
+    "Systems programming",
+    "Developer tools",
+    "CS fundamentals",
+    "Infrastructure and distributed systems"
+  ],
 
-  // Add 3 to 5 short example answers written by you.
-  // Used for TONE ONLY, never as new facts. Leave empty until you fill them in.
-  samples: []
+  // Example answers written by Farhan. Used for TONE ONLY, never as new facts.
+  // Add 2 to 4 more short samples here anytime.
+  samples: [
+    "I didn't want to build another tool that sends code to an LLM and guesses the time complexity. I wanted to experiment with static analysis. So I used Tree-sitter to parse different languages and built an analysis pipeline around the program structure. It isn't perfect, because static analysis has limitations, but that's what makes the problem interesting."
+  ]
 };
