@@ -1,6 +1,7 @@
 import {
   BookOpen,
   Building2,
+  Clock,
   Code2,
   Cpu,
   Crown,
@@ -69,14 +70,13 @@ export const projects = [
     color: "cyan"
   },
   {
-    title: "saarthi",
-    year: "2025",
+    title: "tempo",
+    year: "2026",
     description:
-      "Mental health support platform for college students: AI chat with crisis detection, anonymous counselor booking, peer forum and wellness tracking.",
-    tags: ["Astro", "React", "Tailwind"],
-    icon: HeartPulse,
-    repo: gh("saarthi"),
-    live: "https://saarthi-astrilo-monk.vercel.app/",
+      "Fast, tiny, offline desktop focus app for Windows and Linux built in Rust. Includes clock, timers, Pomodoro, stopwatch, routines, local SQLite history and an optional music-reactive background.",
+    tags: ["Rust", "Desktop", "SQLite"],
+    icon: Clock,
+    repo: gh("tempo"),
     color: "magenta"
   },
 
@@ -196,6 +196,17 @@ export const projects = [
     color: "cyan"
   },
   {
+    title: "saarthi",
+    year: "2025",
+    description:
+      "Mental health support platform for college students: AI chat with crisis detection, anonymous counselor booking, peer forum and wellness tracking.",
+    tags: ["Astro", "React", "Tailwind"],
+    icon: HeartPulse,
+    repo: gh("saarthi"),
+    live: "https://saarthi-astrilo-monk.vercel.app/",
+    color: "magenta"
+  },
+  {
     title: "country-weather-explorer",
     year: "2025",
     description:
@@ -227,7 +238,7 @@ export const projects = [
   }
 ];
 
-export const featuredTitles = ["netauditai", "code-tracer", "emotion-tracker", "chess-assist", "saarthi"];
+export const featuredTitles = ["netauditai", "code-tracer", "emotion-tracker", "chess-assist", "tempo"];
 
 export const featuredProjects = featuredTitles
   .map((title) => projects.find((project) => project.title === title))

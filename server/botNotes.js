@@ -35,6 +35,14 @@ export const botNotes = {
     result: "",
     limitations: ""
   },
+  tempo: {
+    problem: "",
+    myContribution: "",
+    keyDecisions: "",
+    hardestBug: "",
+    result: "",
+    limitations: ""
+  },
   saarthi: {
     problem: "",
     myContribution: "",
